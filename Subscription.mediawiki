@@ -1,1 +1,0 @@
-[abp:subscribe?location=https%3A//easylist-downloads.adblockplus.org/easylist.txt&title=EasyList Alta Subscribe to MyAdFilter].
